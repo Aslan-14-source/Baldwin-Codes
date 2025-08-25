@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baldwin Codes - Ana Səhifə</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Baldwın Codes</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ana Səhifə</a></li>
+        <li><a href="about.html">Haqqımda</a></li>
+        <li><a href="products.html">Məhsullar</a></li>
+        <li><a href="contact.html">Əlaqə</a></li>
+      </ul>
+    </nav>
+    <button id="mode-toggle">🌙</button>
+  </header>
+
+  <section id="hero">
+    <div class="hero-content">
+      <h1><span id="typing"></span></h1>
+      <p>Baldwin Codes</p>
+      <a href="about.html" class="btn">Haqqımda</a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+    const toggleBtn = document.getElementById('mode-toggle');
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('light-mode');
+      toggleBtn.textContent = document.body.classList.contains('light-mode') ? "🌙" : "☀️";
+    });
+  </script>
+  <footer>
+    <p>Made with by Aslan</p>
+    <div class="footer-icons">
+      <a href="https://instagram.com/baldwinnn_944" target="_blank"><img src="Instagram_logo_2022.svg.png"></a>
+      <a href="https://github.com/Aslan-14-source" target="_blank"><img src="githublogo.png"></a>
+      <a href="https://www.tiktok.com/@user26484622875837" target="_blank"><img
+          src="tiktok-app-icon-logo-2025-1-removebg-preview.png"></a>
+    </div>
+  </footer>
+</body>
+
+</html>
